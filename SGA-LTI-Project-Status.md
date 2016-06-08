@@ -8,4 +8,4 @@ SGA-LTI is an LTI application for Staff-Graded Assignments, intended to be used 
 
 Developer Resources and Test Data
 ---------------------------------
-- [test courses](https://edge.edx.org/courses/course-v1:MITx+B101+2015_T3/)
+- [Test course](https://edge.edx.org/courses/course-v1:MITx+B101+2015_T3/)
